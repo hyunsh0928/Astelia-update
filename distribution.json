@@ -1,0 +1,315 @@
+{
+  "version": "1.0.0",
+  "rss": "https://hyunsh0928.github.io/Astelia-update/news.xml",
+  "servers": [
+    {
+      "id": "astelia-26.2",
+      "name": "ASTELIA",
+      "description": "생활 콘텐츠 판타지 RPG 서버 아스텔리아",
+      "icon": "https://hyunsh0928.github.io/Astelia-update/servers/astelia-26.2/servericon.png",
+      "version": "1.0.0",
+      "address": "asteliaserver.kro.kr",
+      "minecraftVersion": "26.2",
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.20.1",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1988880,
+            "MD5": "2e3dc8eebfde75fc8078c931090cd46f",
+            "url": "https://hyunsh0928.github.io/Astelia-update/repo/lib/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "26.2-fabric-0.20.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2838,
+                "MD5": "c284b743c2aa416736cbdf2d50e985ff",
+                "url": "https://hyunsh0928.github.io/Astelia-update/repo/versions/26.2-fabric-0.20.1/26.2-fabric-0.20.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.10.1",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126151,
+                "MD5": "9cb72080438acf27f2607002e1444a7b",
+                "url": "https://hyunsh0928.github.io/Astelia-update/repo/lib/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.10.1",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35140,
+                "MD5": "6dd9011ec87f65e4b2e14e938c4118e4",
+                "url": "https://hyunsh0928.github.io/Astelia-update/repo/lib/org/ow2/asm/asm-analysis/9.10.1/asm-analysis-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.10.1",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74840,
+                "MD5": "8eee0b1bdd046baf472eb83dd5e6bb44",
+                "url": "https://hyunsh0928.github.io/Astelia-update/repo/lib/org/ow2/asm/asm-commons/9.10.1/asm-commons-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.10.1",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51958,
+                "MD5": "62541e1dc62331408ef31317555bf4fa",
+                "url": "https://hyunsh0928.github.io/Astelia-update/repo/lib/org/ow2/asm/asm-tree/9.10.1/asm-tree-9.10.1.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.10.1",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 95628,
+                "MD5": "d0892ecb209867805e7d2418e5dc6c42",
+                "url": "https://hyunsh0928.github.io/Astelia-update/repo/lib/org/ow2/asm/asm-util/9.10.1/asm-util-9.10.1.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.17.5+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1551593,
+                "MD5": "5fd69fb11801c52d88a854ffe05eb839",
+                "url": "https://hyunsh0928.github.io/Astelia-update/repo/lib/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kr.cozylife:altcursor:1.0.0+mc26.2@jar",
+          "name": "Alt Cursor",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 11902,
+            "url": "https://hyunsh0928.github.io/Astelia-update/servers/astelia-26.2/fabricmods/required/altcursor-1.0.0%2Bmc26.2.jar",
+            "MD5": "e61207398b58cb8f20fb66068acddbe8"
+          }
+        },
+        {
+          "id": "kr.cozylife.astelia.ui:astelia_ui:0.1.0+mc26.2@jar",
+          "name": "Astelia UI",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 3949829,
+            "url": "https://hyunsh0928.github.io/Astelia-update/servers/astelia-26.2/fabricmods/required/asteliaui-0.1.0%2Bmc26.2.jar",
+            "MD5": "ff2ee701642531cb20eedc7ee4dc7954"
+          }
+        },
+        {
+          "id": "me.shedaniel.autoconfig.example:cloth-config:26.2.155@jar",
+          "name": "Cloth Config v26.2",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1135186,
+            "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/Nv3xnWXd/cloth-config-26.2.155.jar",
+            "MD5": "776ec6f7bea662823c7acc7aa8b66c68"
+          }
+        },
+        {
+          "id": "com.dreamdisplays.platform.server:dreamdisplays:1.10.9@jar",
+          "name": "Dream Displays",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 26634569,
+            "url": "https://cdn.modrinth.com/data/4IIKQyBu/versions/4RuguyLv/dreamdisplays-fabric-26.2-1.10.9.jar",
+            "MD5": "fd56ec02dfb83195405353e258a4f592"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.161.0+26.2@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2566123,
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar",
+            "MD5": "e3f5660aa6ae0bdc4adc5a0a613d049d"
+          }
+        },
+        {
+          "id": "com.keybind.mod:keybind:1.0.5@jar",
+          "name": "Keybind",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 61540,
+            "url": "https://cdn.modrinth.com/data/yuttqmXl/versions/mxiqRD8s/Fabric-Keybind-26-1.0.5.jar",
+            "MD5": "6e396334947f010ac323107166b0ed40"
+          }
+        },
+        {
+          "id": "com.loohp.imageframe:imageframeclient:1.2.0@jar",
+          "name": "ImageFrame Client",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 266913,
+            "url": "https://cdn.modrinth.com/data/7JSyQd4e/versions/3oal0krh/ImageFrameClient-26.2-fabric-1.2.0.jar",
+            "MD5": "d0eb49bcfc75e2cd2ed0132c4b9b7b3a"
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.11.4+mc26.2@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2821616,
+            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/gxZWWnKH/iris-fabric-1.11.4%2Bmc26.2.jar",
+            "MD5": "267fa2e0f6994162f8dbde33d54dc2ce"
+          }
+        },
+        {
+          "id": "com.terraformersmc:modmenu:20.0.4@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 858881,
+            "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6Y7arWuG/modmenu-20.0.4.jar",
+            "MD5": "fb51b39760ccea810e8cbb93982df151"
+          }
+        },
+        {
+          "id": "yalter.mousetweaks:mousetweaks:2.31@jar",
+          "name": "Mouse Tweaks",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 75872,
+            "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/jOiTBIaB/MouseTweaks-fabric-mc26.2-2.31.jar",
+            "MD5": "ea54d30650e306e2cbc6a4b9910d7a9b"
+          }
+        },
+        {
+          "id": "generated.fabricmod:placeholder-api:3.1.0-beta.1+26.2@jar",
+          "name": "Placeholder API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 254973,
+            "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/NDqH16LT/placeholder-api-3.1.0-beta.1%2B26.2.jar",
+            "MD5": "2acee95d87c4e626781880017e3ee03d"
+          }
+        },
+        {
+          "id": "su.plo.voice:plasmovoice:2.1.17@jar",
+          "name": "Plasmo Voice",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 12247451,
+            "url": "https://cdn.modrinth.com/data/1bZhdhsH/versions/lmQvyHuY/plasmovoice-fabric-26.2-2.1.17.jar",
+            "MD5": "91dead85f43a5bf70858bd65ea93e7d2"
+          }
+        },
+        {
+          "id": "net.caffeinemc.mods:sodium:0.9.2+mc26.2@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1885572,
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2%2Bmc26.2.jar",
+            "MD5": "fa97af208c24e320899c00cd0cff698a"
+          }
+        },
+        {
+          "id": "me.zipestudio.talkingheads.entrypoint:talkingheads:1.1.4+26.2+fabric@jar",
+          "name": "Talking Heads",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 286799,
+            "url": "https://cdn.modrinth.com/data/Os35nfkh/versions/cSZGeb5a/talking-heads-1.1.4%2B26.2%2Bfabric.jar",
+            "MD5": "e85871fd22e45375360c4f2cf48b98f2"
+          }
+        },
+        {
+          "id": "xaero.minimap:xaerominimap:26.6.2@jar",
+          "name": "Xaero's Minimap",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2225160,
+            "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/kYWdcLLn/xaerominimap-fabric-26.2-26.6.2.jar",
+            "MD5": "e82649c8da1a7542e648c81facdc0295"
+          }
+        },
+        {
+          "id": "xaero.map:xaeroworldmap:1.47.2@jar",
+          "name": "Xaero's World Map",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1484601,
+            "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/W8qSt5Gs/xaeroworldmap-fabric-26.2-1.47.2.jar",
+            "MD5": "ffa8a29ec5a37d8701e0ea921780d020"
+          }
+        },
+        {
+          "id": "dev.isxander.yacl3.platform:yet_another_config_lib_v3:3.9.7+26.2-fabric@jar",
+          "name": "YetAnotherConfigLib",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1125271,
+            "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/DoR7RYgi/yet_another_config_lib_v3-3.9.7%2B26.2-fabric.jar",
+            "MD5": "be53135d52491002749dc30dfccf46c2"
+          }
+        },
+        {
+          "id": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+          "name": "Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+          "type": "File",
+          "artifact": {
+            "size": 1791406,
+            "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip",
+            "MD5": "73eac5d017a268ea8175c2025c2863ad",
+            "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip"
+          }
+        },
+        {
+          "id": "ComplementaryReimagined_r5.9.3.zip",
+          "name": "ComplementaryReimagined_r5.9.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 553397,
+            "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/Bqen1mJX/ComplementaryReimagined_r5.9.3.zip",
+            "MD5": "54cd249cd1e95a4e19f0ea2cb4369e71",
+            "path": "shaderpacks/ComplementaryReimagined_r5.9.3.zip"
+          }
+        },
+        {
+          "id": "ComplementaryUnbound_r5.9.3.zip",
+          "name": "ComplementaryUnbound_r5.9.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 553400,
+            "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/B1kyfoUZ/ComplementaryUnbound_r5.9.3.zip",
+            "MD5": "e9c0e174f43125d45b192ef684f5d4d4",
+            "path": "shaderpacks/ComplementaryUnbound_r5.9.3.zip"
+          }
+        },
+        {
+          "id": "Sildur's Vibrant Shaders v2.02 Extreme.zip",
+          "name": "Sildur's Vibrant Shaders v2.02 Extreme.zip",
+          "type": "File",
+          "artifact": {
+            "size": 251371,
+            "url": "https://cdn.modrinth.com/data/z8EjLYqN/versions/J4RlzpKF/Sildur%27s%20Vibrant%20Shaders%20v2.02%20Extreme.zip",
+            "MD5": "f6ce201a9bde444260734d67ec42b4d9",
+            "path": "shaderpacks/Sildur's Vibrant Shaders v2.02 Extreme.zip"
+          }
+        }
+      ]
+    }
+  ]
+}
