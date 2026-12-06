@@ -28,5 +28,5 @@
 | [xaeroworldmap-fabric-26.2-1.47.2.jar](https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map) | All Rights Reserved | xaero96 | Modrinth 공식 다운로드로 연결 |
 | [yet_another_config_lib_v3-3.9.7+26.2-fabric.jar](https://isxander.dev) | LGPL-3.0-or-later | isXander | Modrinth 공식 다운로드로 연결 |
 
-외부 모드는 각 제작자의 Modrinth 공식 다운로드 주소로 연결되며 이 저장소에는 올리지 않아요.
+외부 모드와 셰이더 팩은 각 제작자의 Modrinth 공식 다운로드 주소로 연결되며 이 저장소에는 올리지 않아요.
 페브릭 로더/라이브러리(`repo/`)는 Fabric 공식 저장소에서 받은 그대로예요.
