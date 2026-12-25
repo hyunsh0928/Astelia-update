@@ -114,9 +114,9 @@
           "name": "Astelia UI",
           "type": "FabricMod",
           "artifact": {
-            "size": 18137136,
+            "size": 18280841,
             "url": "https://hyunsh0928.github.io/Astelia-update/servers/astelia-26.2/fabricmods/required/asteliaui-0.1.0%2Bmc26.2.jar",
-            "MD5": "d8856bd49500d373fb2de0d860271cdc"
+            "MD5": "47135437d89d2ad93c877ab44c5fb87d"
           }
         },
         {
