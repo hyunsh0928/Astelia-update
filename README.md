@@ -1,6 +1,23 @@
-# 아스텔리아 런처 배포 파일
+# 아스텔리아 런처
 
-아스텔리아 서버 런처가 내려받는 파일 목록이에요. 사람이 직접 받을 필요는 없어요.
+## 플레이어용 런처 내려받기
+
+**[Astelia-setup-2.2.1.exe 내려받기](https://github.com/hyunsh0928/Astelia-update/raw/installer/Astelia-setup-2.2.1.exe)** (Windows 10/11 64비트, 약 103 MB)
+
+1. 위 링크로 받은 파일을 실행해요.
+2. "Windows의 PC 보호" 창이 뜨면 `추가 정보` -> `실행` 을 눌러요. 서명하지 않은 설치 파일이라 뜨는 창이에요.
+3. 설치한 ASTELIA 를 실행하고, 마인크래프트 자바 에디션이 있는 Microsoft 계정으로 로그인해요.
+4. PLAY 를 눌러요. 자바 25 를 설치할지 묻는 창이 뜨면 `자바 설치` 를 눌러요. 모드는 런처가 알아서 받아요.
+
+서버가 닫혀 있거나 접속 허용 목록에 없으면 들어갈 수 없어요.
+
+파일 확인(SHA-256): `62AADF0CBF4A3462285BF497EDDBBF1ECCADDBE1E79F9550ADE7876BBA652B99`
+
+이 런처는 [Helios Launcher](https://github.com/dscalzi/HeliosLauncher)(MIT)를 바탕으로 만들었어요.
+
+## 런처 배포 파일
+
+아래는 런처가 자동으로 내려받는 파일이에요. 사람이 직접 받을 필요는 없어요.
 
 ## 사용 모드
 
